@@ -1,0 +1,47 @@
+===== macOS Security & System Audit =====
+Generated: 2025-12-09_22-44-31
+
+[+] Environment
+User: abdulhamza
+Host: Abdul’s MacBook Air
+macOS: 15.7.1 (24G231)
+
+[+] FileVault status
+FileVault is On.
+
+[+] Firewall status (0=Off,1=On,2=On/Essential)
+1
+
+[+] Checking for software updates (may take a minute)
+Software Update Tool
+
+Finding available software
+Software Update found the following new or updated software:
+* Label: Safari26.1SequoiaAuto-26.1
+	Title: Safari, Version: 26.1, Size: 220750KiB, Recommended: YES, 
+* Label: macOS Sequoia 15.7.2-24G325
+	Title: macOS Sequoia 15.7.2, Version: 15.7.2, Size: 2005362KiB, Recommended: YES, Action: restart, 
+* Label: macOS Tahoe 26.1-25B78
+	Title: macOS Tahoe 26.1, Version: 26.1, Size: 7986336KiB, Recommended: YES, Action: restart, 
+
+[+] Disk usage (/)
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    10Gi   171Gi     6%    426k  1.8G    0%   /
+
+[+] Logged-in users
+abdulhamza       console      Dec  9 20:47 
+abdulhamza       ttys000      Dec  9 22:22 
+
+[+] System Integrity Protection (SIP)
+System Integrity Protection status: enabled.
+
+[+] Gatekeeper
+assessments enabled
+
+[+] Uptime and load
+22:44  up  1:58, 2 users, load averages: 1.69 1.77 1.69
+
+[+] ALERTS
+⚠️  System updates available
+
+===== Audit Complete =====
